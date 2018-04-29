@@ -1,1 +1,1 @@
-Welcome to the php-data-siswa wiki!
+Install Xampp terlebih dahulu
